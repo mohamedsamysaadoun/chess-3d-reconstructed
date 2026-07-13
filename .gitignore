@@ -1,0 +1,42 @@
+# Reference RE artifacts (too large for git, available in original RE repo)
+reference/dump_decoded.cs
+reference/stringliteral.json
+
+# Unity generated
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# Unity meta files for ignored folders
+reference/dump_decoded.cs.meta
+reference/stringliteral.json.meta
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+
+# Crash reports
+crashlytics-build.properties
+sysinfo.txt
+
+# EncryptKey (if any)
+*.keystore
+*.jks
